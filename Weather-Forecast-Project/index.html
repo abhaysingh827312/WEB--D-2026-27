@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyCast - Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <h1 class="logo">Sky<span>Cast</span></h1>
+
+      <div class="nav-right">
+        <div class="search-bar">
+          <input type="text" value="Ghaziabad, UP" placeholder="Enter city name..." readonly>
+          <button type="button" class="btn btn-shine">Search</button>
+        </div>
+
+        <!-- Unit Toggle (No JS needed) -->
+        <div class="pill-toggle">
+          <input type="radio" id="deg-c" name="temp-unit" checked>
+          <label for="deg-c">°C</label>
+          <input type="radio" id="deg-f" name="temp-unit">
+          <label for="deg-f">°F</label>
+        </div>
+
+        <button type="button" class="btn btn-outline">↻ Refresh</button>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Grid -->
+    <main class="grid-layout">
+
+      <!-- Left Side -->
+      <div class="left-side">
+
+        <!-- Current Weather Hero Card -->
+        <section class="box hero">
+          <div class="hero-info">
+            <span class="city-tag">📍 Ghaziabad, Uttar Pradesh</span>
+            <h2 class="big-temp">17°C</h2>
+            <p class="condition">Mostly Cloudy</p>
+            <p class="date-text">Sunday, Dec 27 • High 24°C / Low 14°C</p>
+
+            <div class="hero-btns">
+              <a href="#week-forecast" class="btn btn-shine">View Forecast</a>
+              <button type="button" class="btn btn-outline">★ Save City</button>
+            </div>
+          </div>
+
+          <div class="weather-emoji">☁️</div>
+        </section>
+
+        <!-- Small Weather Details Cards -->
+        <section class="small-cards">
+          <div class="mini-box">
+            <p class="label">Humidity</p>
+            <h3>90%</h3>
+            <span>High tonight</span>
+          </div>
+          <div class="mini-box">
+            <p class="label">Wind Speed</p>
+            <h3>6 mph</h3>
+            <span>Southeast</span>
+          </div>
+          <div class="mini-box">
+            <p class="label">Rain Chance</p>
+            <h3>10%</h3>
+            <span>Mostly dry</span>
+          </div>
+          <div class="mini-box">
+            <p class="label">UV Index</p>
+            <h3>0</h3>
+            <span>Low (Night)</span>
+          </div>
+        </section>
+
+        <!-- Hourly Strip -->
+        <section class="box">
+          <div class="box-top">
+            <h3>Hourly Forecast</h3>
+            <div class="pill-toggle">
+              <input type="radio" id="h-temp" name="hourly" checked>
+              <label for="h-temp">Temp</label>
+              <input type="radio" id="h-wind" name="hourly">
+              <label for="h-wind">Wind</label>
+              <input type="radio" id="h-rain" name="hourly">
+              <label for="h-rain">Rain</label>
+            </div>
+          </div>
+
+          <div class="hours-row">
+            <div class="hour-card now">
+              <span>Now</span>
+              <strong>☁️</strong>
+              <p>17°C</p>
+            </div>
+            <div class="hour-card">
+              <span>01:00</span>
+              <strong>☁️</strong>
+              <p>16°C</p>
+            </div>
+            <div class="hour-card">
+              <span>02:00</span>
+              <strong>🌥️</strong>
+              <p>15°C</p>
+            </div>
+            <div class="hour-card">
+              <span>03:00</span>
+              <strong>☁️</strong>
+              <p>15°C</p>
+            </div>
+            <div class="hour-card">
+              <span>04:00</span>
+              <strong>🌥️</strong>
+              <p>14°C</p>
+            </div>
+            <div class="hour-card">
+              <span>05:00</span>
+              <strong>🌫️</strong>
+              <p>14°C</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Side: 7-Day Forecast -->
+      <aside class="box" id="week-forecast">
+        <div class="box-top">
+          <h3>7-Day Forecast</h3>
+          <div class="pill-toggle">
+            <input type="radio" id="d7" name="days" checked>
+            <label for="d7">7 Days</label>
+            <input type="radio" id="d14" name="days">
+            <label for="d14">14 Days</label>
+          </div>
+        </div>
+
+        <div class="days-list">
+          <div class="day-row">
+            <span class="day">Today</span>
+            <span class="icon">☁️</span>
+            <span class="low">14°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 44%; width: 56%;"></div>
+            </div>
+            <span class="high">24°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Mon</span>
+            <span class="icon">🌧️</span>
+            <span class="low">14°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 44%; width: 50%;"></div>
+            </div>
+            <span class="high">23°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Tue</span>
+            <span class="icon">⛅</span>
+            <span class="low">14°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 44%; width: 28%;"></div>
+            </div>
+            <span class="high">19°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Wed</span>
+            <span class="icon">☀️</span>
+            <span class="low">9°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 17%; width: 50%;"></div>
+            </div>
+            <span class="high">18°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Thu</span>
+            <span class="icon">☀️</span>
+            <span class="low">6°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 0%; width: 67%;"></div>
+            </div>
+            <span class="high">18°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Fri</span>
+            <span class="icon">⛅</span>
+            <span class="low">7°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 6%; width: 67%;"></div>
+            </div>
+            <span class="high">19°</span>
+          </div>
+
+          <div class="day-row">
+            <span class="day">Sat</span>
+            <span class="icon">🌤️</span>
+            <span class="low">6°</span>
+            <div class="range-bg">
+              <div class="range-fill" style="left: 0%; width: 83%;"></div>
+            </div>
+            <span class="high">21°</span>
+          </div>
+        </div>
+
+        <div class="bottom-btn">
+          <button type="button" class="btn btn-outline full-btn">Download Report</button>
+        </div>
+      </aside>
+
+    </main>
+
+    <footer class="footer">
+      <p>SkyCast Weather UI • Made with HTML &amp; CSS</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,423 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0b1120);
+  color: #f1f5f9;
+  padding: 24px 16px;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header / Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+  padding: 4px 5px 4px 14px;
+  gap: 8px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  width: 165px;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+   BUTTONS & HOVER EFFECTS
+   =========================== */
+.btn {
+  position: relative;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+/* Click press effect */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Primary button with sliding shine effect */
+.btn-shine {
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  color: #0f172a;
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+}
+
+.btn-shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-shine:hover::before {
+  left: 100%;
+}
+
+.btn-shine:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(56, 189, 248, 0.45);
+}
+
+/* Outline glass button with glow on hover */
+.btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-outline:hover {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.22);
+}
+
+.full-btn {
+  width: 100%;
+  padding: 10px;
+}
+
+/* Pure CSS Toggle Switch */
+.pill-toggle {
+  display: inline-flex;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 30px;
+  padding: 3px;
+}
+
+.pill-toggle input {
+  display: none;
+}
+
+.pill-toggle label {
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.pill-toggle input:checked + label {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+/* Main Grid */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 20px;
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 22px;
+  backdrop-filter: blur(12px);
+}
+
+.box-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.box-top h3 {
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+/* Hero Card */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(99, 102, 241, 0.1));
+  gap: 16px;
+}
+
+.city-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.big-temp {
+  font-size: 4.2rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.condition {
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+
+.date-text {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.weather-emoji {
+  font-size: 5rem;
+}
+
+/* 4 Mini Cards */
+.small-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.mini-box {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 15px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.mini-box:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.mini-box .label {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.mini-box h3 {
+  font-size: 1.35rem;
+}
+
+.mini-box span {
+  font-size: 0.76rem;
+  color: #94a3b8;
+}
+
+/* Hourly Forecast Row */
+.hours-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.hour-card {
+  min-width: 85px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 14px 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hour-card:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+}
+
+.hour-card.now {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: #38bdf8;
+}
+
+.hour-card span {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.hour-card strong {
+  font-size: 1.5rem;
+}
+
+/* 7-Day Forecast */
+.days-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.day-row {
+  display: grid;
+  grid-template-columns: 60px 34px 36px 1fr 36px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.4);
+  transition: background 0.2s ease;
+}
+
+.day-row:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.day {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.icon {
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.low {
+  color: #94a3b8;
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.high {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.range-bg {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.range-fill {
+  position: absolute;
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #38bdf8, #fbbf24);
+}
+
+.bottom-btn {
+  margin-top: 18px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.82rem;
+  padding-top: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 860px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .small-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-btns {
+    justify-content: center;
+  }
+
+  .big-temp {
+    font-size: 3.5rem;
+  }
+}
