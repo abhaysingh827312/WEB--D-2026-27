@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Card</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Outer Box */
+        .outer-box {
+            width: 500px;
+            margin: 50px auto 30px;
+            padding: 30px;
+            border: 2px solid #5b5bfb;
+            border-radius: 25px;
+            background-color: white;
+            box-shadow: 0 4px 12px gray;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        /* Main Heading */
+        .heading {
+            background-color: rgb(91, 91, 251);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 22px;
+            font-weight: bold;
+
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 75%;
+            box-sizing: border-box;
+        }
+
+        /* Inner Box */
+        .profile-card {
+            border: 2px solid #5b5bfb;
+            border-radius: 20px;
+            padding: 35px 20px 20px;
+            background-color: #ffffff;
+        }
+
+        /* Student Photo */
+        .photo {
+            text-align: center;
+            margin: 10px 0 25px;
+        }
+
+        .photo img {
+            width: 150px;
+            height: 150px;
+            border: 2px solid #5b5bfb;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        /* Student Name */
+        .name-box {
+            background-color: rgb(91, 91, 251);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 15px;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        /* Student Details */
+        .details {
+            color: black;
+            text-align: left;
+            line-height: 2.2;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .details span {
+            display: inline-block;
+            width: 35px;
+            font-size: 22px;
+        }
+
+        .card-icon {
+            color: #5555ee;
+        }
+
+        .cap-icon {
+            color: #5555ee;
+        }
+
+        .mail-icon {
+            color: #ffbf00;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid black;
+            margin: 20px 0;
+        }
+
+        /* About Me */
+        .about-heading {
+            background-color: rgb(91, 91, 251);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 15px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        .about-text {
+            color: black;
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.6;
+            font-size: 17px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 550px) {
+            .outer-box {
+                width: 95%;
+                padding: 20px;
+            }
+
+            .profile-card {
+                padding: 35px 15px 15px;
+            }
+
+            .details {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Outer Box -->
+    <div class="outer-box">
+
+        <div class="heading">
+            Student Profile Card
+        </div>
+
+        <!-- Inner Box -->
+        <div class="profile-card">
+
+            <!-- Student Photo -->
+            <div class="photo">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/034/039/444/small/a-businessman-wearing-a-suit-and-tie-on-an-isolated-white-background-ai-generative-photo.jpg"
+                     alt="Student Photo">
+            </div>
+
+            <!-- Student Name -->
+            <div class="name-box">
+                abhay singh chauhan
+            </div>
+
+            <!-- Student Details -->
+            <div class="details">
+
+                <div>
+                    <span class="card-icon">🪪</span>
+                    Roll No: 2026B01010480
+                </div>
+
+                <div>
+                    <span class="cap-icon">🎓</span>
+                    Branch: CSE
+                </div>
+
+                <div>
+                    <span class="mail-icon">✉️</span>
+                    Email: abhay@example.com
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- About Me -->
+            <div class="about-heading">
+                About Me
+            </div>
+
+            <div class="about-text">
+                Passionate about coding and learning new technologies.
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
